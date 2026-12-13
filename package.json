@@ -4,8 +4,9 @@
   "description": "A plugin for the Camunda Modeler that adds a rich text editor for element documentation.",
   "main": "index.js",
   "scripts": {
-    "all": "run-s bundle",
+    "all": "run-s bundle test",
     "bundle": "webpack",
+    "test": "node --test test/",
     "dev": "webpack -w",
     "distro": "./create-distro.sh",
     "prepublishOnly": "run-s bundle"
